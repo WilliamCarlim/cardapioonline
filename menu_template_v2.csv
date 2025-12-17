@@ -1,0 +1,22 @@
+SECTION,ID,NAME,DESCRIPTION,PRICE,IMAGE_URL,AVAILABLE
+SETTINGS,RESTAURANT_NAME,Pizzaria do João,Nome do seu Restaurante,,,TRUE
+SETTINGS,RESTAURANT_DESCRIPTION,A melhor pizza da região,Subtítulo do site,,,TRUE
+SETTINGS,ADDRESS,Av. Paulista 1000 - SP,Endereço para o rodapé,,,TRUE
+SETTINGS,HOURS,Seg-Dom: 18h às 23h,Horário de Funcionamento,,,TRUE
+SETTINGS,PHONE,5511999999999,Whatsapp number (include country code),,,TRUE
+SETTINGS,DELIVERY_FEE,5.00,Taxa de Entrega Fixa,,,TRUE
+SETTINGS,CURRENCY,R$,Currency Symbol,,,TRUE
+SETTINGS,COLOR_PRIMARY,#ff4757,Cor principal (hex),,,TRUE
+CATEGORY,burgers,Hamburgers,Os melhores lanches da cidade,,,TRUE
+ITEM,burgers,X-Salada,Pão, carne 180g, queijo, alface, tomate,25.90,https://images.unsplash.com/photo-1550547660-d9450f859349?w=500,TRUE
+ADDON,burgers,Bacon Extra,,4.00,,TRUE
+ADDON,burgers,Ovo Extra,,2.00,,TRUE
+ADDON,burgers,Maionese da Casa,,0.00,,TRUE
+SETTINGS,BANNER_IMAGE,https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200,Imagem de capa do site,,,TRUE
+CATEGORY,pizzas,Pizzas Tradicionais,Feitas no forno a lenha,,,TRUE
+ITEM,pizzas,Mussarela,Molho, mussarela, orégano,35.00,https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500,TRUE
+ADDON,pizzas,Borda de Catupiry,,5.00,,TRUE
+ADDON,pizzas,Borda de Cheddar,,5.00,,TRUE
+ITEM,pizzas,Calabresa,Molho, mussarela, calabresa, cebola,38.00,https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500,TRUE
+CATEGORY,drinks,Bebidas,Refrigerantes e sucos,,,TRUE
+ITEM,drinks,Coca Cola 2L,Garrafa,12.00,,TRUE
